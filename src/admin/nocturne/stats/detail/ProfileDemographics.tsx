@@ -3,6 +3,7 @@ import LoadState from "../../shared/LoadState";
 import { useFetch } from "../../shared/useFetch";
 import { getProfileDemographics } from "../statsApi";
 import DistributionPie from "./DistributionPie";
+import IncompleteSignupsCard from "./IncompleteSignupsCard";
 import { periodPhrase } from "./periods";
 import type { Period } from "./periods";
 
@@ -24,9 +25,19 @@ export default function ProfileDemographics({ token, period }: Props) {
     return (
         <LoadState loading={loading && !data} error={error} onRetry={reload}>
             {data && (
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-                    <DistributionPie title={`Tranches d'âge · ${scope}`} slices={data.ages} />
-                    <DistributionPie title={`Pays · ${scope}`} slices={data.countries} />
+                <div className="space-y-4">
+                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                        <DistributionPie title={`Tranches d'âge · ${scope}`} slices={data.ages} />
+                        <DistributionPie title={`Pays · ${scope}`} slices={data.countries} />
+                    </div>
+                    {/* Hidden when the backend does not send the field yet, rather than showing a misleading 0 */}
+                    {data.incompleteSignups !== undefined && (
+                        <IncompleteSignupsCard
+                            incomplete={data.incompleteSignups}
+                            completed={data.ages.reduce((sum, s) => sum + s.value, 0)}
+                            period={period}
+                        />
+                    )}
                 </div>
             )}
         </LoadState>

@@ -31,9 +31,13 @@ export interface MetricHistory {
 export interface Slice {
     label:  string
     value: number
+    warning?: boolean   // set by the backend on a slice that signals a data anomaly
 }
 
 export interface ProfileDemographics {
     ages: Slice[]
     countries: Slice[]
+    // Accounts that never finished sign-up, excluded from ages and countries.
+    // Optional: missing until the backend change is deployed to production.
+    incompleteSignups?: number
 }

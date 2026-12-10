@@ -4,7 +4,7 @@ import { formatNumber, formatPercent } from "../../shared/format";
 import { tooltipProps } from "../chartTheme";
 import type { Slice } from "../types";
 
-// 10 colours: at most 8 countries + "Autres pays" + "Non renseigné"
+// 10 colours: at most 8 countries + "Autres pays" + "Position non partagée"
 const PALETTE = [
     '#7B00D4', '#D4006A', '#00A8D4', '#4ADE80', '#FBBF24',
     '#F87171', '#C4A8E0', '#2DD4BF', '#7B5590', '#3D2A4D',
