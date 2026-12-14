@@ -51,6 +51,9 @@ export interface Dictionary {
     playStore: string
     comingSoon: string
     apps: Record<AppId, { description: string[]; features: string[] }>
+    // Discreet support line under the apps, linking to Tipeee
+    supportPrompt: string
+    supportLink: string
   }
   portfolio: {
     title: string
@@ -73,6 +76,7 @@ export interface Dictionary {
   footer: {
     rights: string
     legal: string
+    support: string
   }
   legalNotice: {
     title: string

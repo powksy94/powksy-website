@@ -36,7 +36,7 @@ export const legalNotice: Dictionary['legalNotice'] = {
   },
   data: {
     title: '5. 个人数据',
-    noCollection: '本网站不通过表单直接收集任何个人数据。互动仅限于指向第三方服务 (GitHub、LinkedIn、Discord) 的链接, 这些服务受其各自隐私政策的约束。',
+    noCollection: '本网站不通过表单直接收集任何个人数据。互动仅限于指向第三方服务 (GitHub、LinkedIn、Discord、Tipeee) 的链接, 这些服务受其各自隐私政策的约束。通过 Tipeee 提供的支持完全由 Tipeee 处理, Powksy 不会收到任何支付数据。',
     rights: '根据《通用数据保护条例》(GDPR - 欧盟第 2016/679 号条例) 和法国《数据保护法》, 您有权访问、更正、反对处理和删除与您有关的数据。如需行使此权利, 请联系:',
   },
   cookies: {

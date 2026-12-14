@@ -37,7 +37,7 @@ export const legalNotice: Dictionary['legalNotice'] = {
   },
   data: {
     title: '5. Dados pessoais',
-    noCollection: 'Este site não recolhe quaisquer dados pessoais diretamente através de formulários. As interações limitam-se a ligações para serviços de terceiros (GitHub, LinkedIn, Discord), sujeitos às suas próprias políticas de privacidade.',
+    noCollection: 'Este site não recolhe quaisquer dados pessoais diretamente através de formulários. As interações limitam-se a ligações para serviços de terceiros (GitHub, LinkedIn, Discord, Tipeee), sujeitos às suas próprias políticas de privacidade. O apoio através da Tipeee é gerido inteiramente pela Tipeee: a Powksy não recebe quaisquer dados de pagamento.',
     rights: 'Nos termos do Regulamento Geral sobre a Proteção de Dados (RGPD - Regulamento UE 2016/679) e da lei francesa relativa à informática e às liberdades, tem o direito de acesso, retificação, oposição e apagamento dos dados que lhe dizem respeito. Para exercer este direito, contacte:',
   },
   cookies: {

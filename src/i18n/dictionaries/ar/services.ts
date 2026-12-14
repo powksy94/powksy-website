@@ -15,6 +15,8 @@ export const services: Dictionary['services'] = {
   appsSubtitle: 'اكتشف تطبيقات الجوال التي طوّرتها Powksy.',
   playStore: 'عرض على Play Store',
   comingSoon: 'قريبًا',
+  supportPrompt: 'هل أعجبتك التطبيقات؟',
+  supportLink: 'ادعم تطويرها',
   apps: {
     password: {
       description: [

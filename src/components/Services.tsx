@@ -3,6 +3,7 @@ import { Globe, Smartphone } from 'lucide-react'
 import dailyFactsLogo from '../assets/daily-facts-logo.png'
 import nocturneLogo from '../assets/nocturne-logo.webp'
 import passwordLogo from '../assets/password-mobile-app-logo.png'
+import { SUPPORT_URL } from '../config/support'
 import type { AppId } from '../i18n/types'
 import { useI18n } from '../i18n/useI18n'
 
@@ -141,6 +142,19 @@ export default function Services() {
             </motion.div>
           ))}
         </div>
+
+        {/* Discreet support line, same plain external link as the footer */}
+        <p className="text-center text-sm text-gray-500 mt-10">
+          {t.services.supportPrompt}{' '}
+          <a
+            href={SUPPORT_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-violet-400 hover:text-violet-300 hover:underline underline-offset-4 transition-colors"
+          >
+            {t.services.supportLink}
+          </a>
+        </p>
 
       </div>
     </section>

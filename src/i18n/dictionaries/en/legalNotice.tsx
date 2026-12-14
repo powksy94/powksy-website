@@ -36,7 +36,7 @@ export const legalNotice: Dictionary['legalNotice'] = {
   },
   data: {
     title: '5. Personal data',
-    noCollection: 'This website does not collect any personal data directly through forms. Interactions are limited to links to third-party services (GitHub, LinkedIn, Discord), which are subject to their own privacy policies.',
+    noCollection: 'This website does not collect any personal data directly through forms. Interactions are limited to links to third-party services (GitHub, LinkedIn, Discord, Tipeee), which are subject to their own privacy policies. Support through Tipeee is handled entirely by Tipeee: Powksy never receives any payment data.',
     rights: 'Under the General Data Protection Regulation (GDPR - EU Regulation 2016/679) and the French Data Protection Act, you have the right to access, rectify, object to and delete data concerning you. To exercise this right, contact:',
   },
   cookies: {
