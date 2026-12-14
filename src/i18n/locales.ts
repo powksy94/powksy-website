@@ -1,4 +1,4 @@
-export type LocaleCode = 'fr' | 'en' | 'es' | 'pt-PT' | 'pt-BR' | 'ar' | 'zh-CN' | 'ja'
+export type LocaleCode = 'fr' | 'en' | 'es' | 'de' | 'pt-PT' | 'pt-BR' | 'ar' | 'zh-CN' | 'ja'
 
 export interface LocaleInfo {
   code: LocaleCode
@@ -17,6 +17,7 @@ export const LOCALES: LocaleInfo[] = [
   { code: 'fr', path: '', label: 'Français', short: 'FR', dir: 'ltr' },
   { code: 'en', path: 'en', label: 'English', short: 'EN', dir: 'ltr' },
   { code: 'es', path: 'es', label: 'Español', short: 'ES', dir: 'ltr' },
+  { code: 'de', path: 'de', label: 'Deutsch', short: 'DE', dir: 'ltr' },
   { code: 'pt-PT', path: 'pt-pt', label: 'Português (Portugal)', short: 'PT-PT', dir: 'ltr' },
   { code: 'pt-BR', path: 'pt-br', label: 'Português (Brasil)', short: 'PT-BR', dir: 'ltr' },
   { code: 'ar', path: 'ar', label: 'العربية', short: 'AR', dir: 'rtl' },

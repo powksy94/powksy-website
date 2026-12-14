@@ -3,6 +3,7 @@ import type { Dictionary } from '../types'
 import { fr } from './fr'
 import { en } from './en'
 import { es } from './es'
+import { de } from './de'
 import { ptPT } from './pt-PT'
 import { ptBR } from './pt-BR'
 import { ar } from './ar'
@@ -13,6 +14,7 @@ export const DICTIONARIES: Record<LocaleCode, Dictionary> = {
   fr,
   en,
   es,
+  de,
   'pt-PT': ptPT,
   'pt-BR': ptBR,
   ar,
