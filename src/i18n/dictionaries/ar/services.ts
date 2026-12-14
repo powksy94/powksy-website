@@ -9,7 +9,11 @@ export const services: Dictionary['services'] = {
   },
   mobile: {
     title: 'تطبيقات الجوال',
-    desc: 'تطبيقات متعددة المنصات لنظامي iOS وAndroid مبنية بتقنية Flutter.',
+    desc: 'تطبيقات متعددة المنصات مبنية بتقنية Flutter لنظام Android، وiOS قريبًا.',
+  },
+  backend: {
+    title: 'الواجهات الخلفية وواجهات API',
+    desc: 'واجهات API آمنة وعالية الأداء: المصادقة وقواعد البيانات والنشر والصيانة.',
   },
   appsTitle: 'تطبيقاتنا',
   appsSubtitle: 'اكتشف تطبيقات الجوال التي طوّرتها Powksy.',

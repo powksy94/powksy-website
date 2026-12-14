@@ -1,16 +1,31 @@
 import { motion } from 'framer-motion'
-import { Globe, Smartphone } from 'lucide-react'
+import { Globe, Server, Smartphone } from 'lucide-react'
 import dailyFactsLogo from '../assets/daily-facts-logo.png'
 import nocturneLogo from '../assets/nocturne-logo.webp'
 import passwordLogo from '../assets/password-mobile-app-logo.png'
 import { SUPPORT_URL } from '../config/support'
+import ServiceCard from './ServiceCard'
+import type { StackItem } from './StackBadges'
 import type { AppId } from '../i18n/types'
 import { useI18n } from '../i18n/useI18n'
 
-const webServices = [
+const webStack: StackItem[] = [
   { label: 'React', color: 'bg-cyan-500/20 text-cyan-400 border-cyan-500/30' },
-  { label: 'Flask', color: 'bg-gray-500/20 text-gray-300 border-gray-500/30' },
-  { label: 'Django', color: 'bg-green-500/20 text-green-400 border-green-500/30' },
+  { label: 'TypeScript', color: 'bg-blue-500/20 text-blue-400 border-blue-500/30' },
+  { label: 'Tailwind', color: 'bg-sky-500/20 text-sky-400 border-sky-500/30' },
+]
+
+const mobileStack: StackItem[] = [
+  { label: 'Flutter', color: 'bg-blue-500/20 text-blue-400 border-blue-500/30' },
+  { label: 'Dart', color: 'bg-sky-500/20 text-sky-400 border-sky-500/30' },
+  { label: 'Firebase', color: 'bg-amber-500/20 text-amber-400 border-amber-500/30' },
+]
+
+const backendStack: StackItem[] = [
+  { label: 'Node.js', color: 'bg-green-500/20 text-green-400 border-green-500/30' },
+  { label: 'Express', color: 'bg-gray-500/20 text-gray-300 border-gray-500/30' },
+  { label: 'MongoDB', color: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30' },
+  { label: 'Railway', color: 'bg-violet-500/20 text-violet-300 border-violet-500/30' },
 ]
 
 // packageId: Play Store id, null while the app isn't published yet
@@ -35,48 +50,10 @@ export default function Services() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6 mb-20">
-          <motion.div
-            className="bg-white/5 border border-white/10 rounded-2xl p-8 hover:border-violet-500/50 transition-colors"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-          >
-            <div className="w-12 h-12 bg-violet-600/20 rounded-xl flex items-center justify-center mb-6">
-              <Globe className="text-violet-400" size={24} />
-            </div>
-            <h3 className="text-xl font-semibold text-white mb-3">{t.services.web.title}</h3>
-            <p className="text-gray-400 leading-relaxed mb-6">
-              {t.services.web.desc}
-            </p>
-            <div className="flex gap-2 flex-wrap">
-              {webServices.map(s => (
-                <span key={s.label} className={`text-xs border px-3 py-1 rounded-full font-medium ${s.color}`}>
-                  {s.label}
-                </span>
-              ))}
-            </div>
-          </motion.div>
-
-          <motion.div
-            className="bg-white/5 border border-white/10 rounded-2xl p-8 hover:border-violet-500/50 transition-colors"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-          >
-            <div className="w-12 h-12 bg-violet-600/20 rounded-xl flex items-center justify-center mb-6">
-              <Smartphone className="text-violet-400" size={24} />
-            </div>
-            <h3 className="text-xl font-semibold text-white mb-3">{t.services.mobile.title}</h3>
-            <p className="text-gray-400 leading-relaxed mb-6">
-              {t.services.mobile.desc}
-            </p>
-            <span className="text-xs border border-blue-500/30 bg-blue-500/20 text-blue-400 px-3 py-1 rounded-full font-medium">
-              Flutter
-            </span>
-          </motion.div>
+        <div className="grid md:grid-cols-3 gap-6 mb-20">
+          <ServiceCard icon={Globe} title={t.services.web.title} desc={t.services.web.desc} stack={webStack} />
+          <ServiceCard icon={Smartphone} title={t.services.mobile.title} desc={t.services.mobile.desc} stack={mobileStack} delay={0.1} />
+          <ServiceCard icon={Server} title={t.services.backend.title} desc={t.services.backend.desc} stack={backendStack} delay={0.2} />
         </div>
 
         {/* Mobile Apps Showcase */}

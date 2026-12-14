@@ -9,7 +9,11 @@ export const services: Dictionary['services'] = {
   },
   mobile: {
     title: 'Mobile Apps',
-    desc: 'Cross-platform iOS & Android apps built with Flutter.',
+    desc: 'Cross-platform apps built with Flutter, for Android, iOS coming soon.',
+  },
+  backend: {
+    title: 'Back-end & APIs',
+    desc: 'Secure, high-performance APIs: authentication, databases, deployment and maintenance.',
   },
   appsTitle: 'Our apps',
   appsSubtitle: 'Discover the mobile apps built by Powksy.',

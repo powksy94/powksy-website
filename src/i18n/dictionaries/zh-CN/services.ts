@@ -9,7 +9,11 @@ export const services: Dictionary['services'] = {
   },
   mobile: {
     title: '移动应用',
-    desc: '使用 Flutter 构建的 iOS 与 Android 跨平台应用。',
+    desc: '使用 Flutter 构建的跨平台应用, 支持 Android, iOS 即将推出。',
+  },
+  backend: {
+    title: '后端与 API',
+    desc: '安全、高性能的 API: 身份验证、数据库、部署与维护。',
   },
   appsTitle: '我们的应用',
   appsSubtitle: '探索 Powksy 开发的移动应用。',

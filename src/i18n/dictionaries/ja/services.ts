@@ -9,7 +9,11 @@ export const services: Dictionary['services'] = {
   },
   mobile: {
     title: 'モバイルアプリ',
-    desc: 'Flutter で開発する iOS・Android 対応のクロスプラットフォームアプリ。',
+    desc: 'Flutter で開発するクロスプラットフォームアプリ。Android 対応、iOS は近日対応予定。',
+  },
+  backend: {
+    title: 'バックエンド・API',
+    desc: '安全で高性能な API: 認証、データベース、デプロイ、保守。',
   },
   appsTitle: '私たちのアプリ',
   appsSubtitle: 'Powksy が開発したモバイルアプリをご覧ください。',

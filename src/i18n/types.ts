@@ -46,6 +46,7 @@ export interface Dictionary {
     subtitle: string
     web: { title: string; desc: string }
     mobile: { title: string; desc: string }
+    backend: { title: string; desc: string }
     appsTitle: string
     appsSubtitle: string
     playStore: string

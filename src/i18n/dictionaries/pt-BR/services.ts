@@ -9,7 +9,11 @@ export const services: Dictionary['services'] = {
   },
   mobile: {
     title: 'Aplicativos Mobile',
-    desc: 'Aplicativos multiplataforma para iOS e Android desenvolvidos com Flutter.',
+    desc: 'Aplicativos multiplataforma desenvolvidos com Flutter, para Android, iOS em breve.',
+  },
+  backend: {
+    title: 'Back-end e APIs',
+    desc: 'APIs seguras e de alto desempenho: autenticação, bancos de dados, deploy e manutenção.',
   },
   appsTitle: 'Nossos aplicativos',
   appsSubtitle: 'Conheça os aplicativos mobile desenvolvidos pela Powksy.',
