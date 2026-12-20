@@ -52,6 +52,10 @@ export const portfolio: Dictionary['portfolio'] = {
       title: 'Gestão de transações COBOL',
       description: 'Programa COBOL de gestão de transações financeiras com menu de consola e ficheiro sequencial.',
     },
+    cobolBatch: {
+      title: 'Batch bancário noturno (COBOL)',
+      description: 'Batch COBOL de atualização noturna de contas: cruzamento de ficheiros, controlos, juros devedores, rejeições e relatório de controlo equilibrado.',
+    },
     cubeGame: {
       title: 'Cube Game (C# / WPF)',
       description: 'Aplicação de secretária WPF em C# com arquitetura em camadas (Core, lógica de jogo, interface).',

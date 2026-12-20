@@ -52,6 +52,10 @@ export const portfolio: Dictionary['portfolio'] = {
       title: 'COBOL 交易管理',
       description: '使用控制台菜单和顺序文件管理金融交易的 COBOL 程序。',
     },
+    cobolBatch: {
+      title: '夜间银行批处理 (COBOL)',
+      description: '用 COBOL 编写的夜间账户更新批处理: 文件匹配、业务校验、透支利息、拒绝记录以及平衡的控制报告。',
+    },
     cubeGame: {
       title: 'Cube Game (C# / WPF)',
       description: 'C# WPF 桌面应用, 采用分层架构 (Core、游戏逻辑、界面)。',

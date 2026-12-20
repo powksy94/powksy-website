@@ -15,6 +15,10 @@ export const services: Dictionary['services'] = {
     title: 'バックエンド・API',
     desc: '安全で高性能な API: 認証、データベース、デプロイ、保守。',
   },
+  banking: {
+    title: '銀行システム・COBOL',
+    desc: 'COBOL によるバッチ処理: 順次ファイル、業務チェック、金融計算、管理レポート。',
+  },
   appsTitle: '私たちのアプリ',
   appsSubtitle: 'Powksy が開発したモバイルアプリをご覧ください。',
   playStore: 'Play Store で見る',

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Globe, Server, Smartphone } from 'lucide-react'
+import { Globe, Landmark, Server, Smartphone } from 'lucide-react'
 import dailyFactsLogo from '../assets/daily-facts-logo.png'
 import nocturneLogo from '../assets/nocturne-logo.webp'
 import passwordLogo from '../assets/password-mobile-app-logo.png'
@@ -28,6 +28,12 @@ const backendStack: StackItem[] = [
   { label: 'Railway', color: 'bg-violet-500/20 text-violet-300 border-violet-500/30' },
 ]
 
+const bankingStack: StackItem[] = [
+  { label: 'COBOL', color: 'bg-orange-500/20 text-orange-400 border-orange-500/30' },
+  { label: 'GnuCOBOL', color: 'bg-amber-500/20 text-amber-400 border-amber-500/30' },
+  { label: 'Batch', color: 'bg-gray-500/20 text-gray-300 border-gray-500/30' },
+]
+
 // packageId: Play Store id, null while the app isn't published yet
 const mobileApps: { id: AppId; name: string; logo: string; packageId: string | null }[] = [
   { id: 'password', name: 'Password Mobile App', logo: passwordLogo, packageId: 'com.passwordmobileapp.app' },
@@ -50,10 +56,11 @@ export default function Services() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 mb-20">
+        <div className="grid md:grid-cols-2 gap-6 mb-20">
           <ServiceCard icon={Globe} title={t.services.web.title} desc={t.services.web.desc} stack={webStack} />
           <ServiceCard icon={Smartphone} title={t.services.mobile.title} desc={t.services.mobile.desc} stack={mobileStack} delay={0.1} />
           <ServiceCard icon={Server} title={t.services.backend.title} desc={t.services.backend.desc} stack={backendStack} delay={0.2} />
+          <ServiceCard icon={Landmark} title={t.services.banking.title} desc={t.services.banking.desc} stack={bankingStack} delay={0.3} />
         </div>
 
         {/* Mobile Apps Showcase */}

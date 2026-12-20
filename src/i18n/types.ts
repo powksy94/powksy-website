@@ -15,6 +15,7 @@ export type ProjectId =
   | 'datingApp'
   | 'datingBackend'
   | 'cobol'
+  | 'cobolBatch'
   | 'cubeGame'
 
 export type ValueId = 'web' | 'mobile' | 'deploy' | 'result'
@@ -47,6 +48,7 @@ export interface Dictionary {
     web: { title: string; desc: string }
     mobile: { title: string; desc: string }
     backend: { title: string; desc: string }
+    banking: { title: string; desc: string }
     appsTitle: string
     appsSubtitle: string
     playStore: string

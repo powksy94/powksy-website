@@ -15,6 +15,10 @@ export const services: Dictionary['services'] = {
     title: 'Back-end & API',
     desc: 'APIs sécurisées et performantes : authentification, bases de données, déploiement et maintenance.',
   },
+  banking: {
+    title: 'Systèmes bancaires & COBOL',
+    desc: 'Traitements batch COBOL : fichiers séquentiels, contrôles de gestion, calculs financiers et rapports de contrôle.',
+  },
   appsTitle: 'Nos applications',
   appsSubtitle: 'Découvrez les apps mobiles développées par Powksy.',
   playStore: 'Voir sur Play Store',

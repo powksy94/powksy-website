@@ -54,6 +54,10 @@ export const portfolio: Dictionary['portfolio'] = {
       title: 'إدارة المعاملات بلغة COBOL',
       description: 'برنامج COBOL لإدارة المعاملات المالية عبر قائمة طرفية وملف تسلسلي.',
     },
+    cobolBatch: {
+      title: 'معالجة دفعية مصرفية ليلية (COBOL)',
+      description: 'برنامج دفعي بلغة COBOL لتحديث الحسابات ليلًا: مطابقة الملفات وعمليات التحقق وفوائد السحب على المكشوف والمعاملات المرفوضة وتقرير رقابة متوازن.',
+    },
     cubeGame: {
       title: 'Cube Game (C# / WPF)',
       description: 'تطبيق سطح مكتب بـ C#\u200E وWPF ببنية متعددة الطبقات (Core، منطق اللعبة، الواجهة).',

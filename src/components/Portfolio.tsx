@@ -14,6 +14,7 @@ const techColors: Record<string, string> = {
   'MongoDB': 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30',
   'Express': 'bg-gray-500/20 text-gray-300 border-gray-500/30',
   'COBOL': 'bg-orange-500/20 text-orange-400 border-orange-500/30',
+  'Shell': 'bg-lime-500/20 text-lime-400 border-lime-500/30',
   'Dart': 'bg-indigo-500/20 text-indigo-400 border-indigo-500/30',
   'HTML': 'bg-red-500/20 text-red-400 border-red-500/30',
   'CSS': 'bg-pink-500/20 text-pink-400 border-pink-500/30',
@@ -34,6 +35,7 @@ const projects: { id: ProjectId; tech: string[]; link: string }[] = [
   { id: 'datingApp', tech: ['Flutter', 'Dart'], link: 'https://github.com/powksy94/dating_app' },
   { id: 'datingBackend', tech: ['TypeScript', 'Node.js'], link: 'https://github.com/powksy94/dating_app_backend' },
   { id: 'cobol', tech: ['COBOL'], link: 'https://github.com/powksy94/Cobol_test_transaction' },
+  { id: 'cobolBatch', tech: ['COBOL', 'Shell'], link: 'https://github.com/powksy94/cobol_maj_account_nocturne' },
   { id: 'cubeGame', tech: ['C#'], link: 'https://github.com/powksy94/cube-csharp-project' },
 ]
 

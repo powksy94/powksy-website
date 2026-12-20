@@ -15,6 +15,10 @@ export const services: Dictionary['services'] = {
     title: 'الواجهات الخلفية وواجهات API',
     desc: 'واجهات API آمنة وعالية الأداء: المصادقة وقواعد البيانات والنشر والصيانة.',
   },
+  banking: {
+    title: 'الأنظمة المصرفية وCOBOL',
+    desc: 'معالجة دفعية بلغة COBOL: الملفات التسلسلية وضوابط الأعمال والحسابات المالية وتقارير الرقابة.',
+  },
   appsTitle: 'تطبيقاتنا',
   appsSubtitle: 'اكتشف تطبيقات الجوال التي طوّرتها Powksy.',
   playStore: 'عرض على Play Store',
